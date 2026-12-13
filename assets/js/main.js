@@ -61,9 +61,13 @@
   gsap.set('.dock', { y: 140 });
   PPQX.initUI();
   PPQX.initScenes();
-  PPQX.runIntro(() => {
-    if (lenis) lenis.start();
-    ScrollTrigger.refresh();
+  PPQX.runIntro({
+    // Unlock scrolling as soon as the page is visible, not when the last flourish ends.
+    onInteractive: () => {
+      if (lenis) lenis.start();
+      ScrollTrigger.refresh();
+    },
+    onDone: () => ScrollTrigger.refresh(),
   });
 
   // Re-measure once all media has settled.

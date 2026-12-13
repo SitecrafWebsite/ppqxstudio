@@ -202,8 +202,8 @@
 }
 .phone video { width: 100%; aspect-ratio: 9 / 19.5; object-fit: cover; object-position: top; }
 .project.is-revealed .browser, .project.is-revealed .phone { transition: transform 0.9s var(--ease); }
-.project.is-revealed .project__media:hover .browser { transform: scale(0.985) rotate(-0.6deg); }
-.project.is-revealed .project__media:hover .phone { transform: translateY(-14px) rotate(-4deg); }
+.project.is-revealed .project__media:is(:hover, .is-inview) .browser { transform: scale(0.985) rotate(-0.6deg); }
+.project.is-revealed .project__media:is(:hover, .is-inview) .phone { transform: translateY(-14px) rotate(-4deg); }
 
 .project__meta { display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 1.2rem; }
 .project__num { grid-row: span 3; font-size: 0.75rem; color: var(--coral); padding-top: 0.6rem; }
@@ -236,7 +236,7 @@
   border-radius: 50%; background: radial-gradient(circle, rgba(255, 104, 69, 0.35), transparent 70%);
   transition: transform 1s var(--ease);
 }
-.pillar:hover::after { transform: scale(1.4) translate(-10%, -10%); }
+.pillar:is(:hover, .is-inview)::after { transform: scale(1.4) translate(-10%, -10%); }
 
 .svc-list { border-bottom: 1px solid var(--line); }
 .svc {

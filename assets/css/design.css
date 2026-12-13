@@ -1,0 +1,71 @@
+/* =========================================================
+   PPQX Studio — UI/UX design section
+   case cards (app screens, store) · brand & campaign reel
+   ========================================================= */
+.uiux { padding: clamp(5rem, 12vh, 9rem) 0 clamp(6rem, 13vh, 10rem); border-top: 1px solid var(--line); overflow: hidden; overflow: clip; }
+.uiux .section-head, .cases { margin-inline: var(--pad); }
+
+.cases { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(1rem, 1.8vw, 1.8rem); }
+.case {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: grid; align-content: space-between; gap: clamp(2rem, 4vw, 3.5rem);
+  border-radius: var(--radius);
+}
+.case__body { display: grid; gap: 1.1rem; align-content: start; padding: clamp(1.75rem, 3.2vw, 3.25rem) clamp(1.5rem, 3.2vw, 3.25rem) 0; }
+.case__type { font-size: 0.75rem; letter-spacing: 0.04em; opacity: 0.75; }
+.case h3 { font-size: clamp(2.3rem, 4.2vw, 4.6rem); line-height: 0.94; }
+.case__body > p:not(.case__type) { max-width: 46ch; opacity: 0.84; }
+.case .tags { margin-top: 0.4rem; }
+.case .tags li { border-color: currentColor; border-color: color-mix(in srgb, currentColor 30%, transparent); }
+.case__stage { position: relative; }
+
+.case--burrito {
+  grid-column: 1 / -1; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: center;
+  color: var(--ivory);
+  background: radial-gradient(ellipse 60% 90% at 78% 70%, #b3130f 0%, rgba(179, 19, 15, 0) 72%), var(--ink);
+}
+.case--burrito .case__body { padding-bottom: clamp(1.75rem, 3.2vw, 3.25rem); }
+.case--medical { background: #d5dff6; }
+.case--store { background: var(--ivory-2); }
+
+/* Phone screens */
+.shot {
+  position: absolute; top: 0; overflow: hidden;
+  aspect-ratio: 412 / 880;
+  border: clamp(4px, 0.45vw, 7px) solid #0b1615;
+  border-radius: clamp(18px, 2vw, 32px);
+  background: #fff;
+  box-shadow: 0 40px 70px -30px rgba(12, 36, 34, 0.6);
+}
+.shot img { width: 100%; height: auto; }
+.shot--main { left: 50%; width: 34%; margin-left: -17%; z-index: 2; }
+.shot--left, .shot--right { width: 28%; }
+.shot--left { left: 5%; top: 13%; }
+.shot--right { right: 5%; top: 18%; }
+/* The cards crop the phones at the bottom edge, like screens rising into frame. */
+.case--burrito .case__stage { align-self: end; aspect-ratio: 1 / 0.74; margin-top: clamp(2rem, 4vw, 4rem); }
+.case--medical .case__stage { aspect-ratio: 1 / 0.66; }
+
+.case--store .case__stage { padding-left: clamp(1.5rem, 3.2vw, 3.25rem); margin-bottom: clamp(2rem, 5vw, 5rem); }
+.case--store .browser { border-radius: 14px 0 0 14px; width: 118%; }
+.case--store .browser img { width: 100%; height: auto; }
+
+/* Brand & campaign reel */
+.reel { margin-top: clamp(4rem, 10vh, 7rem); display: grid; gap: clamp(0.8rem, 1.4vw, 1.4rem); }
+.reel .label { margin: 0 var(--pad) 0.6rem; }
+.reel__row { overflow: hidden; }
+.reel__track { --h: clamp(210px, 23vw, 360px); display: flex; width: max-content; gap: clamp(0.8rem, 1.4vw, 1.4rem); will-change: transform; }
+.reel__row--logos .reel__track { --h: clamp(120px, 12vw, 190px); }
+.reel__card { flex: none; height: var(--h); border-radius: clamp(12px, 1.2vw, 20px); overflow: hidden; box-shadow: inset 0 0 0 1px var(--line); background: #fff; }
+.reel__card img { height: 100%; width: auto; max-width: none; }
+
+@media (max-width: 860px) {
+  .cases, .case--burrito { grid-template-columns: minmax(0, 1fr); }
+  .case--burrito .case__body { padding-bottom: 0; }
+  .case--burrito .case__stage { margin-top: 0; }
+  .case--burrito .case__stage, .case--medical .case__stage { width: 100%; aspect-ratio: 1 / 0.98; }
+  .shot--main { width: 48%; margin-left: -24%; }
+  .shot--left, .shot--right { width: 38%; }
+  .shot--left { left: -7%; }
+  .shot--right { right: -7%; }
+}

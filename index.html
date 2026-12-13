@@ -22,6 +22,8 @@
   <link rel="stylesheet" href="assets/css/base.css" />
   <link rel="stylesheet" href="assets/css/sections.css" />
   <link rel="stylesheet" href="assets/css/sections-2.css" />
+  <link rel="stylesheet" href="assets/css/design.css" />
+  <link rel="stylesheet" href="assets/css/mobile.css" />
 
   <script type="application/ld+json">
   {
@@ -71,9 +73,10 @@
   <!-- Floating pill navigation -->
   <nav class="dock" aria-label="Primary">
     <a href="#work" class="dock__link">Work</a>
+    <a href="#uiux" class="dock__link dock__link--wide">UI/UX</a>
     <a href="#services" class="dock__link">Services</a>
-    <a href="#process" class="dock__link">Process</a>
-    <a href="#faq" class="dock__link">FAQ</a>
+    <a href="#process" class="dock__link dock__link--wide">Process</a>
+    <a href="#faq" class="dock__link dock__link--wide">FAQ</a>
     <a href="#contact" class="dock__cta" data-magnetic>
       <img src="assets/img/mark-light.png" alt="" width="22" height="22" />
       <span>Let's talk</span>
@@ -140,15 +143,17 @@
 
     <!-- ============ MANIFESTO ============ -->
     <section class="manifesto" id="manifesto" data-zone="teal">
-      <p class="label mono label--light">[ 001 — Who we are ]</p>
-      <p class="manifesto__text" data-fill>
-        Most websites are forgettable. <em class="serif">Ours aren't.</em> We blend sharp UI/UX thinking with clean, fast development — so your brand looks premium, your story lands in seconds, and your visitors become <em class="serif coral">customers.</em>
-      </p>
-      <div class="manifesto__floats" aria-hidden="true">
-        <img src="assets/work/tripandaman/mobile.webp" alt="" class="float float--1" data-speed="-0.25" loading="lazy" />
-        <img src="assets/work/therzz/mobile.webp" alt="" class="float float--2" data-speed="0.18" loading="lazy" />
-        <img src="assets/work/webmatrix/mobile.webp" alt="" class="float float--3" data-speed="-0.12" loading="lazy" />
-        <img src="assets/work/bonton/mobile.webp" alt="" class="float float--4" data-speed="0.3" loading="lazy" />
+      <div class="manifesto__pin">
+        <p class="label mono label--light">[ 001 — Who we are ]</p>
+        <p class="manifesto__text" data-fill>
+          Most websites are forgettable. <em class="serif">Ours aren't.</em> We blend sharp UI/UX thinking with clean, fast development — so your brand looks premium, your story lands in seconds, and your visitors become <em class="serif coral">customers.</em>
+        </p>
+        <div class="manifesto__floats" aria-hidden="true">
+          <img src="assets/work/tripandaman/mobile.webp" alt="" class="float float--1" data-speed="-0.25" loading="lazy" />
+          <img src="assets/work/therzz/mobile.webp" alt="" class="float float--2" data-speed="0.18" loading="lazy" />
+          <img src="assets/work/webmatrix/mobile.webp" alt="" class="float float--3" data-speed="-0.12" loading="lazy" />
+          <img src="assets/work/bonton/mobile.webp" alt="" class="float float--4" data-speed="0.3" loading="lazy" />
+        </div>
       </div>
     </section>
 
@@ -279,11 +284,87 @@
       </div>
     </section>
 
+    <!-- ============ UI/UX DESIGN ============ -->
+    <section class="uiux" id="uiux" data-zone="light">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="label mono">[ 004 — UI/UX design ]</p>
+          <h2 class="display" data-split>Designed to be <em class="serif">used.</em></h2>
+        </div>
+        <p class="section-head__aside">Before the code comes the thinking. App flows, store layouts and brand work from our design desk, worked out screen by screen.</p>
+      </div>
+
+      <div class="cases">
+        <article class="case case--burrito">
+          <div class="case__body">
+            <p class="case__type mono">Mobile app / Food ordering</p>
+            <h3>California <em class="serif">Burrito</em></h3>
+            <p>An ordering app for a quick-service restaurant, from first login to pickup. Customers browse the menu, build their own bowl, earn rewards and find the nearest outlet.</p>
+            <ul class="tags"><li>User personas</li><li>Ordering flow</li><li>Custom toppings</li><li>Rewards</li></ul>
+          </div>
+          <div class="case__stage">
+            <div class="shot shot--left" data-shift="60"><img src="assets/design/burrito-home.webp" alt="California Burrito app home screen with offers and best sellers" width="480" height="1039" loading="lazy" decoding="async" /></div>
+            <div class="shot shot--main"><img src="assets/design/burrito-customise.webp" alt="Customise your bowl screen with toppings and fillings" width="480" height="2587" loading="lazy" decoding="async" data-pan /></div>
+            <div class="shot shot--right" data-shift="110"><img src="assets/design/burrito-menu.webp" alt="Burrito menu screen with prices and ratings" width="480" height="1039" loading="lazy" decoding="async" /></div>
+          </div>
+        </article>
+
+        <article class="case case--medical">
+          <div class="case__body">
+            <p class="case__type mono">Mobile app / Healthcare</p>
+            <h3>Medical <em class="serif">app</em></h3>
+            <p>Doctor consults, medicine orders and health records in one calm, easy interface, planned around both young families and older patients.</p>
+            <ul class="tags"><li>Personas</li><li>Video consult</li><li>Medicine store</li></ul>
+          </div>
+          <div class="case__stage">
+            <div class="shot shot--left" data-shift="60"><img src="assets/design/medical-welcome.webp" alt="Medical app welcome screen" width="480" height="1040" loading="lazy" decoding="async" /></div>
+            <div class="shot shot--main"><img src="assets/design/medical-home.webp" alt="Medical app home screen with services, symptoms and offers" width="480" height="2274" loading="lazy" decoding="async" data-pan /></div>
+            <div class="shot shot--right" data-shift="110"><img src="assets/design/medical-shop.webp" alt="Order medicines online screen" width="480" height="1039" loading="lazy" decoding="async" /></div>
+          </div>
+        </article>
+
+        <article class="case case--store">
+          <div class="case__body">
+            <p class="case__type mono">Web design / Online store</p>
+            <h3>Dr <em class="serif">Merchandise</em></h3>
+            <p>A storefront for custom-printed gifts and stationery. Shoppers pick a product by icon, then personalise it.</p>
+            <ul class="tags"><li>Store design</li><li>Category navigation</li><li>Gifting</li></ul>
+          </div>
+          <div class="case__stage">
+            <div class="browser" data-shift="50"><div class="browser__bar"><i></i><i></i><i></i><span>dr merchandise</span></div>
+              <img src="assets/design/merch-store.webp" alt="Dr Merchandise online store homepage" width="1000" height="523" loading="lazy" decoding="async" /></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="reel">
+        <p class="label mono">Brand &amp; campaign design</p>
+        <div class="reel__row"><div class="reel__track" data-marquee="left">
+          <figure class="reel__card reel__card--poster"><img src="assets/design/poster-sneaker.webp" alt="Puma sneaker campaign poster" width="621" height="720" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-coffeechai.webp" alt="Coffee Chai logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--poster"><img src="assets/design/poster-gita.webp" alt="Gita Mahotsav 2024 countdown creative" width="704" height="720" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-inland-navy.webp" alt="Inland Fence logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--poster"><img src="assets/design/poster-dental.webp" alt="Dental implant campaign creative" width="569" height="720" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-propeller.webp" alt="Propeller logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--poster"><img src="assets/design/poster-renuka.webp" alt="48 Kos Kurukshetra heritage creative" width="575" height="720" loading="lazy" decoding="async" /></figure>
+        </div></div>
+        <div class="reel__row reel__row--logos"><div class="reel__track" data-marquee="right">
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-alptronics.webp" alt="Alptronics Engineering logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-coffeechai-tan.webp" alt="Coffee Chai alternate logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-scafflex.webp" alt="Scafflex logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-igl.webp" alt="IGL logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-inland-red.webp" alt="Inland Fence alternate logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-alptronics-peak.webp" alt="Alptronics Engineering mountain logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+          <figure class="reel__card reel__card--logo"><img src="assets/design/logo-membrantag.webp" alt="Membrantag logo" width="480" height="300" loading="lazy" decoding="async" /></figure>
+        </div></div>
+      </div>
+    </section>
+
     <!-- ============ SERVICES ============ -->
     <section class="services" id="services" data-zone="light">
       <div class="section-head section-head--split">
         <div>
-          <p class="label mono">[ 004 — Services ]</p>
+          <p class="label mono">[ 005 — Services ]</p>
           <h2 class="display" data-split>Two crafts.<br /><em class="serif coral">One</em> studio.</h2>
         </div>
         <p class="section-head__aside">Strategy, design and code under one roof — no hand-offs, no lost-in-translation moments. Just one team obsessed with how your website looks, feels and performs.</p>
@@ -344,7 +425,7 @@
       <div class="build__pin">
         <div class="build__track" data-hscroll>
           <div class="build__intro">
-            <p class="label mono label--ink">[ 005 — What we build ]</p>
+            <p class="label mono label--ink">[ 006 — What we build ]</p>
             <h2>Every kind of website your <em class="serif">brand</em> needs.</h2>
             <p class="build__hint mono">Scroll sideways →</p>
           </div>
@@ -402,7 +483,7 @@
     <section class="process" id="process" data-zone="teal">
       <div class="process__pin">
         <div class="process__left">
-          <p class="label mono label--light">[ 006 — Process ]</p>
+          <p class="label mono label--light">[ 007 — Process ]</p>
           <h2>From first call to <em class="serif coral">launch day.</em></h2>
           <div class="process__counter"><span class="process__current" data-step-num>01</span><span class="process__total">/04</span></div>
           <div class="process__bar"><span data-step-bar></span></div>
@@ -439,7 +520,7 @@
     <!-- ============ WHY US ============ -->
     <section class="why" data-zone="light">
       <div class="section-head">
-        <p class="label mono">[ 007 — Why PPQX ]</p>
+        <p class="label mono">[ 008 — Why PPQX ]</p>
         <h2 class="display" data-split>Built different, <em class="serif">on purpose.</em></h2>
       </div>
       <div class="bento">
@@ -486,7 +567,7 @@
     <!-- ============ FAQ ============ -->
     <section class="faq" id="faq" data-zone="light">
       <div class="faq__left">
-        <p class="label mono">[ 008 — FAQ ]</p>
+        <p class="label mono">[ 009 — FAQ ]</p>
         <h2 class="display" data-split>Good <em class="serif">questions.</em></h2>
         <p>Can't find what you're looking for? Call or WhatsApp us on <a href="tel:+919953471879" class="link">+91 99534 71879</a>.</p>
       </div>
@@ -521,7 +602,7 @@
     <!-- ============ CONTACT ============ -->
     <section class="contact" id="contact" data-zone="coral">
       <div class="contact__head">
-        <p class="label mono label--ink">[ 009 — Let's talk ]</p>
+        <p class="label mono label--ink">[ 010 — Let's talk ]</p>
         <h2 class="contact__title" data-split>Let's make yours <em class="serif">unforgettable.</em></h2>
       </div>
 
@@ -583,7 +664,7 @@
       </div>
       <div class="footer__col">
         <p class="label mono label--light">Explore</p>
-        <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+        <a href="#work">Work</a><a href="#uiux">UI/UX</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a>
       </div>
       <div class="footer__col">
         <p class="label mono label--light">Contact</p>

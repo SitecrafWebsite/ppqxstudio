@@ -13,11 +13,14 @@ index.html              – all page content (projects live here as <article cla
 assets/css/base.css     – tokens, type, buttons, header, dock, cursor, loader
 assets/css/sections.css – hero, ribbons, manifesto, 3D tunnel, work, services
 assets/css/sections-2.css – what-we-build, process, why, FAQ, contact, footer, responsive
+assets/css/design.css    – UI/UX design section (app cases, brand reel)
+assets/css/mobile.css    – phone/tablet scenes and touch states (breakpoints mirrored in scenes.js)
 assets/js/ui.js         – cursor, magnetic buttons, marquees, lazy video, filters, contact form
 assets/js/scenes.js     – GSAP/ScrollTrigger choreography (intro, tunnel, horizontal, process…)
 assets/js/main.js       – Lenis smooth scroll + boot
 assets/img/             – logo cut-outs (teal + light), favicon, OG image
 assets/work/<slug>/     – poster.webp, mobile.webp, desktop.mp4, mobile.mp4 (3.5s loops)
+assets/design/          – UI/UX screens, posters and logos used in the UI/UX section
 tools/                  – capture + QA scripts (not needed in production)
 ```
 
@@ -31,4 +34,4 @@ Libraries load from CDNs: GSAP 3.13 (+ScrollTrigger, SplitText), Lenis, Fontshar
 3. Copy an existing `<article class="project">` in `index.html` and update slug, name, link and copy.
    The 3D showreel tunnel picks it up automatically.
 
-Deploy only `index.html` and `assets/` — `tools/` (with its node_modules) stays local.
+Deploy only `index.html` and `assets/`, leaving out `assets/UI UX related work/` (raw PDF/PSD sources, about 160 MB) — `tools/` (with its node_modules) stays local.
